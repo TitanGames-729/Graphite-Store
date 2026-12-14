@@ -20,10 +20,6 @@ p.active-page span#active {
     color: #000000;
 }
 
-h2#catalogue-section {
-    margin-bottom: 4px;
-}
-
 h2 {
     font-size: 2rem;
     margin-block-start: 0.5rem;
@@ -345,16 +341,28 @@ p#filters {
 }
 
 div#filter-settings {
-    padding: 10px;
+    width: 30vh;
+    padding: 20px;
     background-color: #f4f5f7;
 }
 
 div#filter-settings h3 {
     margin: 0;
+    margin-bottom: 20px;
     font-weight: 600;
     font-size: large;
     color: #4a6d8c;
     width: 250px;
+}
+
+div#filter-settings input[type="checkbox"]:checked {
+    accent-color: #000000;
+    
+}
+
+div#filter-settings input {
+    margin-bottom: 10px;
+    margin-left: 15px;
 }
 
 .filter-section {

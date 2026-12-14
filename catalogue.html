@@ -10,9 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=shopping_cart,search" />
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=shopping_cart,search,menu" />
     <!-- <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" /> -->
     <title>Graphite Store</title>
@@ -70,9 +68,21 @@
     <section class="container filter-section">
         <div id="filter-settings">
             <h3>Category</h3>
+            <input type="checkbox" class="checkbox-filter" id="rods-filter" name="rods-filter" value="rods">
+            <label for="rods-filter">Rods</label><br>
+            <input type="checkbox" class="checkbox-filter" id="sheets-filter" name="sheets-filter" value="sheets">
+            <label for="sheets-filter">Sheets</label><br>
+            <input type="checkbox" class="checkbox-filter" id="powder-filter" name="powder-filter" value="powder">
+            <label for="powder-filter">Powder</label><br>
+            <input type="checkbox" class="checkbox-filter" id="cement-filter" name="cement-filter" value="cement">
+            <label for="cement-filter">Cement</label><br>
+            <input type="checkbox" class="checkbox-filter" id="timber-filter" name="timber-filter" value="timber">
+            <label for="timber-filter">Timber</label><br>
+            <input type="checkbox" class="checkbox-filter" id="wire-filter" name="wire-filter" value="wire">
+            <label for="wire-filter">Wire</label><br>
         </div>
         <div id="filter-products">
-             <div class="product-item">
+            <!--             <div class="product-item">
                 <div id="image">
                     <img src="/img/graphite-rods.jpg" alt="Graphite Rods">
                 </div>
@@ -115,7 +125,7 @@
                     <p class="item-price">$19.99</p>
                     <a href="product.html" class="btn">Add to Cart</a>
                 </div>
-            </div>
+            </div> -->
         </div>
     </section>
     <footer>
@@ -124,6 +134,7 @@
             <a href="https://github.com/TitanGames-729/Graphite-Store" target="_blank">GitHub Repository</a>
         </div>
     </footer>
+    <script src="catalogue.js"></script>
 </body>
 
 </html>

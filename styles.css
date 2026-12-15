@@ -599,6 +599,24 @@ div#specifications {
     padding: 1vh;
 }
 
+/* about us page */
+.about-section {
+    display: flex;
+    gap: 4vh;
+    margin-bottom: 4vh;
+
+}
+
+div#decorative {
+    background: black;
+    flex: 1;
+    /* height: 30vh; */
+}
+
+div#who-we-are {
+    flex: 3;
+}
+
 @media (max-width: 1550px) {
     .promo-sticker {
         display: none;

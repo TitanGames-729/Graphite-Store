@@ -763,4 +763,14 @@ div#who-we-are {
         width: 90%;
     }
 
+    /* product page */
+    .product-section {
+        flex-direction: column;
+    }
+
+    .info-section {
+        flex-direction: column;
+    }
+
+
 }

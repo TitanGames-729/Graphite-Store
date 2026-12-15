@@ -9,7 +9,8 @@ body {
     color: #474747;
 }
 
-p#catalogue-count {
+p#catalogue-count,
+p#description {
     margin-top: 0;
     color: #474747;
     font-size: small;
@@ -275,6 +276,18 @@ div#price {
     align-items: center;
 }
 
+.flex {
+    display: flex;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.align-center {
+    align-items: center;
+} 
+
 .btn {
     display: inline-block;
     padding: 1vh;
@@ -284,6 +297,7 @@ div#price {
     text-decoration: none;
     border-radius: 4px;
     transition: background-color 0.3s ease;
+    border-style: none;
 }
 
 section#categories .category-item div {
@@ -399,7 +413,8 @@ p#subsection-title {
 
 /* product.hmtl */
 
-.product-section {
+.product-section,
+.contact-section {
     display: flex;
     justify-content: flex-start;
     gap: 5vh;
@@ -508,7 +523,7 @@ div#material-calculator {
     flex-direction: column;
 }
 
-h2#calculator-title {
+h2#calculator-title, h2#title-blue {
     color: #4a6d8c;
     font-size: small;
     text-transform: uppercase;
@@ -615,6 +630,54 @@ div#decorative {
 
 div#who-we-are {
     flex: 3;
+}
+
+a#active-page-link {
+    text-decoration: none;
+    color: #474747;
+}
+
+/* contact us */
+
+.contact-section {
+    display: flex;
+    /* width: 100%; */
+}
+
+div#contact-details {
+    flex: 1;
+}
+
+div#contact-details-sub {
+    background-color: #f4f5f7;
+    padding: 3vh;
+
+}
+
+div#form-fields {
+    flex: 1;
+
+}
+
+div#form-fields-sub {
+    display: flex;
+    flex-direction: column;
+}
+
+div#form-fields-sub input {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 2vh;
+    height: 3vh;
+}
+div#form-fields-sub #submit {
+    gap: 2vh;
+}
+div#form-fields-sub #submit p{
+    display: flex;
+    margin: 0;
+    align-items: center;
+    font-size: 2vh;
 }
 
 @media (max-width: 1550px) {
@@ -764,13 +827,10 @@ div#who-we-are {
     }
 
     /* product page */
-    .product-section {
+    .product-section, .info-section, .contact-section {
         flex-direction: column;
     }
 
-    .info-section {
-        flex-direction: column;
-    }
 
 
 }

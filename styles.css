@@ -25,7 +25,7 @@ h2 {
     margin-block-start: 0.5rem;
     margin-block-end: 0.3rem;
     /* display: block; */
-    width: 100%;
+    /* width: 100%; */
 }
 
 .nav-burger-checkbox {
@@ -187,6 +187,7 @@ section#hero-section {
     border-radius: 5px;
     padding: 10px;
     /* width: 340px; */
+    justify-content: space-between;
 }
 
 .product-item h3 {
@@ -245,7 +246,7 @@ section#hero-section {
 
 section#categories,
 .container {
-    margin: 1rem 3rem;
+    margin: 2vh 5vh;
 
 }
 
@@ -255,10 +256,10 @@ p.container {
 }
 
 section#categories h3 {
- margin: 0;
- margin-top: 10px;
- margin-bottom: 1vh;
- text-align: center;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 1vh;
+    text-align: center;
 }
 
 /* section#categories p {
@@ -276,7 +277,7 @@ div#price {
 
 .btn {
     display: inline-block;
-    padding: 10px;
+    padding: 1vh;
     max-height: fit-content;
     background-color: #4a6d8c;
     color: #fff;
@@ -357,7 +358,7 @@ div#filter-settings h3 {
 
 div#filter-settings input[type="checkbox"]:checked {
     accent-color: #000000;
-    
+
 }
 
 div#filter-settings input {
@@ -372,15 +373,230 @@ div#filter-settings input {
 }
 
 div#filter-products {
-display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 2vh;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2vh;
 }
 
 .filter-section img {
     overflow: hidden;
     object-fit: contain;
     width: 120px;
+}
+
+.filter-section h3 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.filter-section p,
+p#subsection-title {
+    font-size: 1cap;
+    color: #555;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+/* product.hmtl */
+
+.product-section {
+    display: flex;
+    justify-content: flex-start;
+    gap: 5vh;
+}
+
+p#subsection-title {
+    font-size: medium;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+div#image-gallery {
+    /* background-color: red; */
+    /* width: 100%; */
+    /* height: 40vh  ; */
+    /* max-width: 40vh;  */
+    min-width: 150px;
+    flex: 1;
+    min-width: 0;
+    align-items: center;
+    flex-direction: column;
+}
+
+div#product-info,
+div#install-main,
+div#spec-main,
+div#image-gallery-sub {
+    flex: 1;
+}
+
+div#image-gallery-sub img {
+    /* background-color: red; */
+    /* max-height: 40vh; */
+}
+
+div#buy-section {
+    display: flex;
+    gap: 4vh;
+    margin-bottom: 2vh;
+}
+
+h3#product-title {
+    margin-top: 0;
+    margin-bottom: 1vh;
+}
+
+p#product-price {
+    margin-top: 0;
+    margin-bottom: 1vh;
+    font-size: small;
+}
+
+p#product-description {
+    font-size: small;
+    margin-top: 0;
+    margin-bottom: 1vh;
+}
+
+
+.product-counter {
+    display: flex;
+    /* gap: 2vh; */
+    align-items: center;
+}
+
+.product-counter button {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    border: 1px solid #eaebee;
+    width: 4vh;
+    justify-content: center;
+}
+
+button#decrement-button {
+    border-radius: 5px 0 0 5px;
+}
+
+button#increment-button {
+    border-radius: 0 5px 5px 0;
+}
+
+.product-counter span#product-count {
+    background-color: #f4f5f7;
+    height: 100%;
+    align-content: center;
+    text-align: center;
+    width: 5vh;
+    border: 1px solid #eaebee;
+    font-weight: 600;
+}
+
+div#image-gallery img {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    display: block;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+div#material-calculator {
+    background-color: #f4f5f7;
+    padding: 3vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h2#calculator-title {
+    color: #4a6d8c;
+    font-size: small;
+    text-transform: uppercase;
+    margin-top: 0;
+}
+
+div#calc-result {
+    margin-top: 1vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+span#result {
+    background-color: #4a6d8c;
+    color: white;
+    font-weight: 600;
+    border-radius: 2px;
+    font-size: small;
+    padding: 1vh;
+}
+
+.button-outline {
+    background-color: transparent;
+    border-style: none;
+    border: solid 1px black;
+    border-radius: 2px;
+    color: #000000;
+    font-weight: 600;
+}
+
+.button-outline:active {
+    color: white;
+    background-color: #000000;
+    transition: all 20ms ease-in-out;
+}
+
+label {
+    font-size: small;
+}
+
+input {
+    padding: 2px;
+    border-radius: 2px;
+    border-style: none;
+    border: 1px solid #eaebee;
+}
+
+div#spec-main,
+div#install-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-section {
+    display: flex;
+    justify-content: flex-start;
+    gap: 5vh;
+}
+
+div#installation-info {
+    padding: 2vh;
+    background-color: #f4f5f7;
+    /* max-height: 30vh; */
+    /* box-sizing: border-box; */
+    flex: 1;
+}
+
+div#specifications {
+    /* flex: 1; */
+}
+
+.specs-table {
+    width: 100%;
+    text-align: left;
+    font-size: 15px;
+    border: 1px solid #bebebe;
+    border-radius: 2px;
+    padding: 1vh;
+}
+
+.specs-table th {
+    width: 30%;
+}
+
+.specs-table th,
+.specs-table td {
+    border-bottom: 1px solid #4a6d8c;
+    padding: 1vh;
 }
 
 @media (max-width: 1550px) {
@@ -473,7 +689,8 @@ gap: 2vh;
     }
 
     .category-section img,
-    .category-list div.category-item img {
+    .category-list div.category-item img,
+    div#filter-products img {
         /* width: 100%; */
         /* max-width: 100%; */
         /* height: 160px; */
@@ -485,18 +702,19 @@ gap: 2vh;
         flex-direction: column;
         gap: 1rem;
     }
-    
+
     .product-item {
         /* overflow: ; */
         /* width: 240px;/ */
     }
-   .product-item img {
+
+    .product-item img {
         /* overflow: ; */
         width: 14vh;
     }
 
     div#product-category {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
         /* max-width: 20px; */
     }
 
@@ -504,7 +722,27 @@ gap: 2vh;
         font-size: small;
     }
 
-    ul#user-actions{
+    ul#user-actions {
         display: none;
     }
+
+    .category-list div.category-item:hover {
+        transform: none;
+    }
+
+    /* catalogue.html */
+
+    div#filter-products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-section {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    div#filter-settings {
+        width: 90%;
+    }
+
 }

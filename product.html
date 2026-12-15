@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=shopping_cart,search,menu" />
+    <!-- <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search" /> -->
+    <title>Graphite Store</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1 id="mobile">
+                <a href="index.html">Graphite Store</a>
+            </h1>
+            <input type="checkbox" id="burger-toggle" class="nav-burger-checkbox">
+            <label for="burger-toggle" class="burger-btn" aria-label="Menu">
+                <span class="material-symbols-outlined">
+                    menu
+                </span>
+            </label>
+            <div class="menu">
+                <h1>
+                    <a href="index.html">Graphite Store</a>
+                </h1>
+                <ul id="main-nav">
+                    <li><a href="catalogue.html" class="active">Catalogue</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <ul id="user-actions">
+                    <li>
+                        <a href="">
+                            <span class="material-symbols-outlined">
+                                search
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="cart.html">
+                            <span class="material-symbols-outlined">
+                                shopping_cart
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <p class="container active-page">Home / Catalogue / <span id="category">category</span> / <span
+            id="active">product</span></p>
+    <section class="product-section container ">
+        <div id="image-gallery">
+            <p id="subsection-title">Image gallery</p>
+            <div id="image-gallery-sub">
+                <img src="" alt="Product">
+            </div>
+        </div>
+        <div id="product-info">
+            <p id="subsection-title">Product info</p>
+            <div>
+                <h3 id="product-title">Product title</h3>
+                <p id="product-price">$price</p>
+                <p id="product-description">Product description</p>
+                <p id="subsection-title">Quantity</p>
+                <div id="buy-section">
+                    <div class="product-counter">
+                        <button id="decrement-button" disabled>-</button>
+                        <span id="product-count">0</span>
+                        <button id="increment-button" class="button-active">+</button>
+                    </div>
+                    <a href="cart.html" class="btn">Add to Cart</a>
+                </div>
+                <div id="material-calculator" class="cement-calculator">
+                    <h2 id="calculator-title">Material calculator</h2>
+                    <label for="surface-area">Surface area</label>
+                    <input type="number" id="surface-area" name="surface-area">
+                    <label for="surface-area">Surface area</label>
+                    <input type="number" id="surface-area" name="surface-area">
+                    <div id="calc-result">
+                        <span id="result">$price</span>
+                        <button id="use-quantity" class="button-outline">Use this quantity</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="info-section container">
+        <div id="spec-main">
+            <p id="subsection-title">Specifications</p>
+            <div id="specifications">
+                <table class="specs-table">
+                    <tbody>
+                        <tr>
+                            <th>Spec1</th>
+                            <td>Value1</td>
+                        </tr>
+                        <tr>
+                            <th>Spec2</th>
+                            <td>Value2</td>
+                        </tr>
+                        <tr>
+                            <th>Spec3</th>
+                            <td>Value3</td>
+                        </tr>
+                        <tr>
+                            <th>Spec4</th>
+                            <td>Value4</td>
+                        </tr>
+                        <tr>
+                            <th>Spec5</th>
+                            <td>Value5</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+        <div id="install-main">
+            <p id="subsection-title">Installation</p>
+            <div id="installation-info">
+                <p id="installation-desc">Installation and description paragraph of the product. Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo nihil atque sequi, illo provident natus. Rem eligendi optio consequatur, ipsam laboriosam doloribus. Repudiandae dicta voluptas itaque placeat iure dolor aliquam sunt ullam tempore, eligendi omnis! Ut eaque quam sit harum. </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Graphite Store. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="https://github.com/TitanGames-729/Graphite-Store" target="_blank">GitHub Repository</a>
+        </div>
+    </footer>
+    <script src="product.js"></script>
+</body>
+
+</html>

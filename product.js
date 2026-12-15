@@ -56,7 +56,30 @@ const products_db = [
 
 ];
 
+// material calculator
 
+const surface_area = document.getElementById("surface-area");
+const depth = document.getElementById("depth");
+const calculated_qtty = document.getElementById("result")
+const use_qtty = document.getElementById("use-quantity");
+
+function calculate_material(){
+    let depth_num = depth.value;
+    let surface_num = surface_area.value;
+    const volume = surface_num * (depth_num / 100);
+    const cement_kg = volume * 320;
+    const bags = Math.ceil(cement_kg/25);
+    calculated_qtty.textContent = bags + " bags";
+    return bags;
+}
+
+surface_area.addEventListener('change', () => {
+    calculate_material();
+});
+
+depth.addEventListener('change', () => {
+    calculate_material();
+});
 
 // quantity
 
@@ -102,6 +125,10 @@ increment_button.addEventListener("click", function () {
 
 decrement_button.addEventListener("click", function () {
     product_decrement();
+});
+
+use_qtty.addEventListener("click", function () {
+    prod_count_span.textContent = calculate_material();
 });
 
 addEventListener("keydown", function (e) {

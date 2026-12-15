@@ -236,7 +236,8 @@ decrement_button.addEventListener("click", function () {
 
 use_qtty.addEventListener("click", function () {
     prod_count_span.textContent = calculate_material();
-    quant_price = Math.ceil(calculate_material() * product.price);
+    quantity = calculate_material();
+    quant_price = Math.ceil(quantity * product.price);
     total_price_elem.textContent = "$" + quant_price;
 });
 

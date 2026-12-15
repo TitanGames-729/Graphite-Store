@@ -129,9 +129,9 @@ const productID = Number(params.get("id"));
 
 const product = products_db.find((item) => item.id === productID);
 
-if (!product){
+if (!product) {
     document.getElementById("product-page").innerHTML = `<p id="product-description">Product with this id does not exist</p>`
-}else{
+} else {
     document.getElementById("category").textContent = product.category;
     document.getElementById("active").textContent = product.title;
     const img = document.getElementById("product-image");
@@ -139,23 +139,25 @@ if (!product){
     document.getElementById("product-title").textContent = product.title;
     document.getElementById("product-price").textContent = "$" + product.price;
     document.getElementById("product-description").textContent = product.description;
-    
+
     document.getElementById("spec-1").textContent = product.spec1;
     document.getElementById("val-1").textContent = product.val1;
-    
+
     document.getElementById("spec-2").textContent = product.spec2;
     document.getElementById("val-2").textContent = product.val2;
-    
+
     document.getElementById("spec-3").textContent = product.spec3;
     document.getElementById("val-3").textContent = product.val3;
-    
+
     document.getElementById("spec-4").textContent = product.spec4;
     document.getElementById("val-4").textContent = product.val4;
-    
+
     document.getElementById("spec-5").textContent = product.spec5;
     document.getElementById("val-5").textContent = product.val5;
-    
+
     document.getElementById("installation-desc").textContent = product.install;
+
+
 
 }
 // material calculator
@@ -165,24 +167,27 @@ const depth = document.getElementById("depth");
 const calculated_qtty = document.getElementById("result")
 const use_qtty = document.getElementById("use-quantity");
 
-function calculate_material(){
+function calculate_material() {
     let depth_num = depth.value;
     let surface_num = surface_area.value;
     const volume = surface_num * (depth_num / 100);
     const cement_kg = volume * 320;
-    const bags = Math.ceil(cement_kg/25);
+    const bags = Math.ceil(cement_kg / 25);
     calculated_qtty.textContent = bags + " bags";
     return bags;
 }
 
-surface_area.addEventListener('change', () => {
-    calculate_material();
-});
+if (product.category !== "cement") {
+    document.getElementById("material-calculator").innerHTML = `<h2 id="calculator-title">Sorry, but material calculator is only available for products under the "cement" section.</h2>`
+} else {
+    surface_area.addEventListener('change', () => {
+        calculate_material();
+    });
 
-depth.addEventListener('change', () => {
-    calculate_material();
-});
-
+    depth.addEventListener('change', () => {
+        calculate_material();
+    });
+}
 // quantity
 
 let quantity = 0;
@@ -200,7 +205,7 @@ function product_increment() {
         quantity++;
         quant_price = Math.ceil(quantity * product.price);
         total_price_elem.textContent = "$" + quant_price;
-       prod_count_span.textContent = quantity;
+        prod_count_span.textContent = quantity;
     }
     if (quantity == 998) {
         increment_button.disabled = true;

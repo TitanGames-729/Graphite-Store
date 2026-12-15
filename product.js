@@ -173,6 +173,7 @@ function calculate_material() {
     const volume = surface_num * (depth_num / 100);
     const cement_kg = volume * 320;
     const bags = Math.ceil(cement_kg / 25);
+    if (bags < 0) bags = 0;
     calculated_qtty.textContent = bags + " bags";
     return bags;
 }

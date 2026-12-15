@@ -58,79 +58,85 @@
     </header>
     <p class="container active-page">Home / Catalogue / <span id="category">category</span> / <span
             id="active">product</span></p>
-    <section class="product-section container ">
-        <div id="image-gallery">
-            <p id="subsection-title">Image gallery</p>
-            <div id="image-gallery-sub">
-                <img src="" alt="Product">
-            </div>
-        </div>
-        <div id="product-info">
-            <p id="subsection-title">Product info</p>
-            <div>
-                <h3 id="product-title">Product title</h3>
-                <p id="product-price">$price</p>
-                <p id="product-description">Product description</p>
-                <p id="subsection-title">Quantity</p>
-                <div id="buy-section">
-                    <div class="product-counter">
-                        <button id="decrement-button" disabled>-</button>
-                        <span id="product-count">0</span>
-                        <button id="increment-button" class="button-active">+</button>
-                    </div>
-                    <a href="cart.html" class="btn">Add to Cart</a>
-                </div>
-                <div id="material-calculator" class="cement-calculator">
-                    <h2 id="calculator-title">Material calculator (Cement)</h2>
-                    <label for="surface-area">Surface area:</label>
-                    <input type="number" id="surface-area" name="surface-area" value="0" step="any">
-                    <label for="depth">Depth:</label>
-                    <input type="number" id="depth" name="depth" value="0" step="any">
-                    <div id="calc-result">
-                        <span id="result">0 bags</span>
-                        <button id="use-quantity" class="button-outline">Use this quantity</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="info-section container">
-        <div id="spec-main">
-            <p id="subsection-title">Specifications</p>
-            <div id="specifications">
-                <table class="specs-table">
-                    <tbody>
-                        <tr>
-                            <th>Spec1</th>
-                            <td>Value1</td>
-                        </tr>
-                        <tr>
-                            <th>Spec2</th>
-                            <td>Value2</td>
-                        </tr>
-                        <tr>
-                            <th>Spec3</th>
-                            <td>Value3</td>
-                        </tr>
-                        <tr>
-                            <th>Spec4</th>
-                            <td>Value4</td>
-                        </tr>
-                        <tr>
-                            <th>Spec5</th>
-                            <td>Value5</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+    <section id="product-page" class="container">
 
-        </div>
-        <div id="install-main">
-            <p id="subsection-title">Installation</p>
-            <div id="installation-info">
-                <p id="installation-desc">Installation and description paragraph of the product. Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo nihil atque sequi, illo provident natus. Rem eligendi optio consequatur, ipsam laboriosam doloribus. Repudiandae dicta voluptas itaque placeat iure dolor aliquam sunt ullam tempore, eligendi omnis! Ut eaque quam sit harum. </p>
+        <section class="product-section">
+            <div id="image-gallery">
+                <p id="subsection-title">Image gallery</p>
+                <div id="image-gallery-sub">
+                    <img id="product-image" src="" alt="Product">
+                </div>
             </div>
-        </div>
+            <div id="product-info">
+                <p id="subsection-title">Product info</p>
+                <div>
+                    <h3 id="product-title">Product title</h3>
+                    <p id="product-price">$price</p>
+                    <p id="product-description">Product description</p>
+                    <p id="subsection-title">Quantity</p>
+                    <div id="buy-section">
+                        <div class="product-counter">
+                            <button id="decrement-button" disabled>-</button>
+                            <span id="product-count">0</span>
+                            <button id="increment-button" class="button-active">+</button>
+                        </div>
+                        <a href="cart.html" class="btn">Add to Cart</a>
+                    </div>
+                    <div id="material-calculator" class="cement-calculator">
+                        <h2 id="calculator-title">Material calculator (Cement)</h2>
+                        <label for="surface-area">Surface area:</label>
+                        <input type="number" id="surface-area" name="surface-area" value="0" step="any">
+                        <label for="depth">Depth:</label>
+                        <input type="number" id="depth" name="depth" value="0" step="any">
+                        <div id="calc-result">
+                            <span id="result">0 bags</span>
+                            <button id="use-quantity" class="button-outline">Use this quantity</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="info-section container">
+            <div id="spec-main">
+                <p id="subsection-title">Specifications</p>
+                <div id="specifications">
+                    <table class="specs-table">
+                        <tbody id="specs-tbody">
+                            <tr>
+                                <th id="spec-1">Spec1</th>
+                                <td id="val-1">Value1</td>
+                            </tr>
+                            <tr>
+                                <th id="spec-2">Spec2</th>
+                                <td id="val-2">Value2</td>
+                            </tr>
+                            <tr>
+                                <th id="spec-3">Spec3</th>
+                                <td id="val-3">Value3</td>
+                            </tr>
+                            <tr>
+                                <th id="spec-4">Spec4</th>
+                                <td id="val-4">Value4</td>
+                            </tr>
+                            <tr>
+                                <th id="spec-5">Spec5</th>
+                                <td id="val-5">Value5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+            <div id="install-main">
+                <p id="subsection-title">Installation</p>
+                <div id="installation-info">
+                    <p id="installation-desc">Installation and description paragraph of the product. Lorem ipsum dolor
+                        sit amet consectetur adipisicing elit. Explicabo nihil atque sequi, illo provident natus. Rem
+                        eligendi optio consequatur, ipsam laboriosam doloribus. Repudiandae dicta voluptas itaque
+                        placeat iure dolor aliquam sunt ullam tempore, eligendi omnis! Ut eaque quam sit harum. </p>
+                </div>
+            </div>
+        </section>
     </section>
 
     <footer>

@@ -79,7 +79,7 @@ function displayProducts(productDB) {
             <p>${product.description}</p>
             <div id="price">
             <p class="item-price">${product.price}</p>
-            <a href="${product.src}" class="btn">Buy</a>
+            <a href="product.html?id=${product.id}" class="btn">Buy</a>
             </div>
             </div>
             `;

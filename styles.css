@@ -510,7 +510,7 @@ button#increment-button {
 div#image-gallery img {
     width: 100%;
     aspect-ratio: 2 / 1;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     margin-top: auto;
     margin-bottom: auto;
